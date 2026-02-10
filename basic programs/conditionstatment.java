@@ -1,0 +1,10 @@
+class ConditionStatement{
+public static void main(String arg[])
+{for (int i=1; i<=3;i++)
+{ for(int j =1;j<=3;j++)
+{ system.out.print.in("("+i+","+j+")")
+
+}
+}
+}
+}
